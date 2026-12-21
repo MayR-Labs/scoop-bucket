@@ -1,0 +1,22 @@
+{
+    "version": "0.6.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/MayR-Labs/mockpit-go/releases/download/v0.6.0/mockpit_0.6.0_windows_amd64.zip",
+            "bin": [
+                "mockpit.exe"
+            ],
+            "hash": "ed4b90dab8e99c3c0da32536553b0fc4d87c321560162f6204546417da2b7dd8"
+        },
+        "arm64": {
+            "url": "https://github.com/MayR-Labs/mockpit-go/releases/download/v0.6.0/mockpit_0.6.0_windows_arm64.zip",
+            "bin": [
+                "mockpit.exe"
+            ],
+            "hash": "4bbe92c0d5e9faed102ffbd6eac6b954b1ed59db9a637565bab43509c434cf8f"
+        }
+    },
+    "homepage": "https://opensource.mlabs.ng/packages/mockpit",
+    "license": "MIT",
+    "description": "A local mock API server your whole team runs from one JSON or YAML file."
+}
