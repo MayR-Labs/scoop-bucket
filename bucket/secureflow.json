@@ -1,0 +1,22 @@
+{
+    "version": "1.4.2",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/MayR-Labs/secureflow-go/releases/download/v1.4.2/secureflow_1.4.2_windows_amd64.zip",
+            "bin": [
+                "secureflow.exe"
+            ],
+            "hash": "6f9348323e3b9bde4bc64397f3888913e3a958e3beb673ffb3535b616384bb4f"
+        },
+        "arm64": {
+            "url": "https://github.com/MayR-Labs/secureflow-go/releases/download/v1.4.2/secureflow_1.4.2_windows_arm64.zip",
+            "bin": [
+                "secureflow.exe"
+            ],
+            "hash": "291bdab4b97943f3606714a0ec584ba6c31685bd3edcdb9c6d8d2e5ab75753ec"
+        }
+    },
+    "homepage": "https://opensource.mlabs.ng/packages/secureflow",
+    "license": "MIT",
+    "description": "Encrypt the sensitive files in your repo and decrypt them in CI/CD."
+}
