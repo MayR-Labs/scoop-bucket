@@ -1,0 +1,22 @@
+{
+    "version": "1.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/MayR-Labs/envdoc-go/releases/download/v1.1.0/envdoc_1.1.0_windows_amd64.zip",
+            "bin": [
+                "envdoc.exe"
+            ],
+            "hash": "e252c74c18aa0d707e194f072eeea5bc80857a628b5537c649032ed2cbe1a709"
+        },
+        "arm64": {
+            "url": "https://github.com/MayR-Labs/envdoc-go/releases/download/v1.1.0/envdoc_1.1.0_windows_arm64.zip",
+            "bin": [
+                "envdoc.exe"
+            ],
+            "hash": "7c30ab380521708b87679bf466b4a0c9d23d186e8e38e7ba9839c4096bdfde60"
+        }
+    },
+    "homepage": "https://opensource.mlabs.ng/packages/envdoc",
+    "license": "MIT",
+    "description": "Document, audit, sync, convert and validate your .env files."
+}
