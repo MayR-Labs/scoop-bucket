@@ -7,6 +7,6 @@ scoop bucket add mayr-labs https://github.com/MayR-Labs/scoop-bucket
 scoop install <tool>
 ```
 
-Tools: `cloak`, `deployer`, `envdoc`, `flagwise`, `mockpit`, `secureflow`.
+Tools: `cloak`, `dbman`, `deployer`, `envdoc`, `flagwise`, `mockpit`, `secureflow`, `tinkpad`.
 
 GoReleaser writes the files in `bucket/` when a tool is released, so don't edit them by hand. A tool appears here after its first release that publishes to Scoop. Report problems in the tool's own repository.
