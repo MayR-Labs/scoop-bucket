@@ -1,22 +1,22 @@
 {
-    "version": "0.3.0",
+    "version": "0.4.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/MayR-Labs/tinkpad-go/releases/download/v0.3.0/tinkpad_0.3.0_windows_amd64.zip",
+            "url": "https://github.com/MayR-Labs/tinkpad-go/releases/download/v0.4.0/tinkpad_0.4.0_windows_amd64.zip",
             "bin": [
                 "tinkpad.exe"
             ],
-            "hash": "aedb8f868d1db022de6f0bcc461e072ec2a22e8fbdf00316e53b009f18f2c020"
+            "hash": "8f860a8887fd215565d9ba95304ae675580518f83aa8a36f5266d03e86c5c929"
         },
         "arm64": {
-            "url": "https://github.com/MayR-Labs/tinkpad-go/releases/download/v0.3.0/tinkpad_0.3.0_windows_arm64.zip",
+            "url": "https://github.com/MayR-Labs/tinkpad-go/releases/download/v0.4.0/tinkpad_0.4.0_windows_arm64.zip",
             "bin": [
                 "tinkpad.exe"
             ],
-            "hash": "1974183e13d23f735fd5f5c6f0c664e4a53275a77945d83c0213a55b92d20253"
+            "hash": "e5f5a4fa4f8fa0524ed71624730b0f6d1de12978e00cea5eed69d036cb9f4f17"
         }
     },
     "homepage": "https://opensource.mlabs.ng/packages/tinkpad",
     "license": "MIT",
-    "description": "A code scratchpad in your browser for JavaScript, PHP, Python and Dart, inside your Laravel, Django and Node projects."
+    "description": "A code scratchpad in your browser for JavaScript, PHP, Python, Dart and Go, inside your Laravel, Django and Node projects."
 }
