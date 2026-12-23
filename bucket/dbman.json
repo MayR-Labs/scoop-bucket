@@ -1,0 +1,22 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/MayR-Labs/dbman-go/releases/download/v0.1.0/dbman_0.1.0_windows_amd64.zip",
+            "bin": [
+                "dbman.exe"
+            ],
+            "hash": "6dabdd27573371f10ab4284fa801bca966aac29189d14c2545db56599ee7f0cc"
+        },
+        "arm64": {
+            "url": "https://github.com/MayR-Labs/dbman-go/releases/download/v0.1.0/dbman_0.1.0_windows_arm64.zip",
+            "bin": [
+                "dbman.exe"
+            ],
+            "hash": "98ca174cb59dd271ea4c26d638b892bd1a9a74ce32b4c568db3d8c949f7fe2c5"
+        }
+    },
+    "homepage": "https://opensource.mlabs.ng/packages/dbman",
+    "license": "MIT",
+    "description": "A local database manager with a web UI: review every change as SQL, then undo it."
+}
