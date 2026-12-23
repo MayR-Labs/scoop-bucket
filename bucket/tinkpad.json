@@ -1,0 +1,22 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/MayR-Labs/tinkpad-go/releases/download/v0.1.0/tinkpad_0.1.0_windows_amd64.zip",
+            "bin": [
+                "tinkpad.exe"
+            ],
+            "hash": "2e7aa820634ac9742b5e1db007d303c99e52c55bb744c317fcf4193a592aca0c"
+        },
+        "arm64": {
+            "url": "https://github.com/MayR-Labs/tinkpad-go/releases/download/v0.1.0/tinkpad_0.1.0_windows_arm64.zip",
+            "bin": [
+                "tinkpad.exe"
+            ],
+            "hash": "83d114b783ad70262e6d22ddb47254cb40ba9a2eec49f8580c58b686610e4f76"
+        }
+    },
+    "homepage": "https://opensource.mlabs.ng/packages/tinkpad",
+    "license": "MIT",
+    "description": "A code scratchpad in your browser for JavaScript, PHP, Python and Dart, inside your Laravel, Django and Node projects."
+}
