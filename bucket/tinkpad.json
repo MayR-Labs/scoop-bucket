@@ -1,19 +1,19 @@
 {
-    "version": "0.2.0",
+    "version": "0.3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/MayR-Labs/tinkpad-go/releases/download/v0.2.0/tinkpad_0.2.0_windows_amd64.zip",
+            "url": "https://github.com/MayR-Labs/tinkpad-go/releases/download/v0.3.0/tinkpad_0.3.0_windows_amd64.zip",
             "bin": [
                 "tinkpad.exe"
             ],
-            "hash": "08d9ffb7dac1308c32b29863302a8a919aa682cdde444bfc63105092da59f57f"
+            "hash": "aedb8f868d1db022de6f0bcc461e072ec2a22e8fbdf00316e53b009f18f2c020"
         },
         "arm64": {
-            "url": "https://github.com/MayR-Labs/tinkpad-go/releases/download/v0.2.0/tinkpad_0.2.0_windows_arm64.zip",
+            "url": "https://github.com/MayR-Labs/tinkpad-go/releases/download/v0.3.0/tinkpad_0.3.0_windows_arm64.zip",
             "bin": [
                 "tinkpad.exe"
             ],
-            "hash": "d60a3e031c613ab5d3bce6a9308f3739eaf33b2c680ef1fc4242c8d29a404857"
+            "hash": "1974183e13d23f735fd5f5c6f0c664e4a53275a77945d83c0213a55b92d20253"
         }
     },
     "homepage": "https://opensource.mlabs.ng/packages/tinkpad",
