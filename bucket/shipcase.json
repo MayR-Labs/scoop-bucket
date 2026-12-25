@@ -1,0 +1,22 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/MayR-Labs/shipcase-go/releases/download/v0.1.0/shipcase_0.1.0_windows_amd64.zip",
+            "bin": [
+                "shipcase.exe"
+            ],
+            "hash": "3bea8f464f24c945ddbf0036939514ea059a2aa7d4263bf5903ba052b5f2b645"
+        },
+        "arm64": {
+            "url": "https://github.com/MayR-Labs/shipcase-go/releases/download/v0.1.0/shipcase_0.1.0_windows_arm64.zip",
+            "bin": [
+                "shipcase.exe"
+            ],
+            "hash": "207b0105508df79d577179f4161bcb2ff507e5c82c4c42e5592106191c12fef0"
+        }
+    },
+    "homepage": "https://opensource.mlabs.ng/packages/shipcase",
+    "license": "MIT",
+    "description": "Pack a web app made with Next.js, Nuxt or React into a single program, or a native app, for macOS, Windows and Linux."
+}
