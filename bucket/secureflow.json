@@ -6,14 +6,14 @@
             "bin": [
                 "secureflow.exe"
             ],
-            "hash": "1126c7b0ccd92493d6031119dd74443ab6cd79c342bbe2a4dfd6f3b60b473abd"
+            "hash": "ff80530b0a9983fb0e145d882c6b4e64f52c02ca9494b2b06580079679bfb728"
         },
         "arm64": {
             "url": "https://github.com/MayR-Labs/secureflow-go/releases/download/v1.4.3/secureflow_1.4.3_windows_arm64.zip",
             "bin": [
                 "secureflow.exe"
             ],
-            "hash": "f9b9f14299878dd42bac96f43b8d1bbffbf321a10e9926ddca7d0b7f368b3cf2"
+            "hash": "c0ad90dd019c99df67a37c197d123fafa96f9d646cf79d973a4fc3ac6d52f862"
         }
     },
     "homepage": "https://opensource.mlabs.ng/packages/secureflow",
