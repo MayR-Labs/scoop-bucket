@@ -1,19 +1,19 @@
 {
-    "version": "1.1.0",
+    "version": "1.1.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/MayR-Labs/envdoc-go/releases/download/v1.1.0/envdoc_1.1.0_windows_amd64.zip",
+            "url": "https://github.com/MayR-Labs/envdoc-go/releases/download/v1.1.1/envdoc_1.1.1_windows_amd64.zip",
             "bin": [
                 "envdoc.exe"
             ],
-            "hash": "e252c74c18aa0d707e194f072eeea5bc80857a628b5537c649032ed2cbe1a709"
+            "hash": "85eadab795a0621967010695a55a097420fc52048a2b5fa1519adcc2e560b8d5"
         },
         "arm64": {
-            "url": "https://github.com/MayR-Labs/envdoc-go/releases/download/v1.1.0/envdoc_1.1.0_windows_arm64.zip",
+            "url": "https://github.com/MayR-Labs/envdoc-go/releases/download/v1.1.1/envdoc_1.1.1_windows_arm64.zip",
             "bin": [
                 "envdoc.exe"
             ],
-            "hash": "7c30ab380521708b87679bf466b4a0c9d23d186e8e38e7ba9839c4096bdfde60"
+            "hash": "7793e01d9537372c14aae40cbe268f356c42bac06e486740f888f82cc74715a0"
         }
     },
     "homepage": "https://opensource.mlabs.ng/packages/envdoc",
