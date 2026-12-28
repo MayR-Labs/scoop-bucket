@@ -1,19 +1,19 @@
 {
-    "version": "0.1.0",
+    "version": "0.2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/MayR-Labs/shipcase-go/releases/download/v0.1.0/shipcase_0.1.0_windows_amd64.zip",
+            "url": "https://github.com/MayR-Labs/shipcase-go/releases/download/v0.2.0/shipcase_0.2.0_windows_amd64.zip",
             "bin": [
                 "shipcase.exe"
             ],
-            "hash": "3bea8f464f24c945ddbf0036939514ea059a2aa7d4263bf5903ba052b5f2b645"
+            "hash": "82fc3533192b7086902db193bfdfd7cba80cfb63bc53bf34b1276504e37cca0b"
         },
         "arm64": {
-            "url": "https://github.com/MayR-Labs/shipcase-go/releases/download/v0.1.0/shipcase_0.1.0_windows_arm64.zip",
+            "url": "https://github.com/MayR-Labs/shipcase-go/releases/download/v0.2.0/shipcase_0.2.0_windows_arm64.zip",
             "bin": [
                 "shipcase.exe"
             ],
-            "hash": "207b0105508df79d577179f4161bcb2ff507e5c82c4c42e5592106191c12fef0"
+            "hash": "a7d75bac6829cbadf7e1ba475a9dae76abc96c2ba3564322290eda005ca11abc"
         }
     },
     "homepage": "https://opensource.mlabs.ng/packages/shipcase",
