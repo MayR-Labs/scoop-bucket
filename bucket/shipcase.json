@@ -6,14 +6,14 @@
             "bin": [
                 "shipcase.exe"
             ],
-            "hash": "82fc3533192b7086902db193bfdfd7cba80cfb63bc53bf34b1276504e37cca0b"
+            "hash": "5e142719fa06f00e9cc0379b02bb5b088ab84ab0ad101cc3e8968996ae1fa7b0"
         },
         "arm64": {
             "url": "https://github.com/MayR-Labs/shipcase-go/releases/download/v0.2.0/shipcase_0.2.0_windows_arm64.zip",
             "bin": [
                 "shipcase.exe"
             ],
-            "hash": "a7d75bac6829cbadf7e1ba475a9dae76abc96c2ba3564322290eda005ca11abc"
+            "hash": "41cd12c3e85a19c821ac1f8c8892370e74a67830966e79e1eed5fa6565ae9e47"
         }
     },
     "homepage": "https://opensource.mlabs.ng/packages/shipcase",
