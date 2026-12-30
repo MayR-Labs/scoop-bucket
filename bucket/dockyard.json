@@ -1,0 +1,22 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/MayR-Labs/dockyard-go/releases/download/v0.1.0/dockyard_0.1.0_windows_amd64.zip",
+            "bin": [
+                "dockyard.exe"
+            ],
+            "hash": "a970dc39d083a631dacbafcf387a58129c7c9146bdcc403492a669690935fa2e"
+        },
+        "arm64": {
+            "url": "https://github.com/MayR-Labs/dockyard-go/releases/download/v0.1.0/dockyard_0.1.0_windows_arm64.zip",
+            "bin": [
+                "dockyard.exe"
+            ],
+            "hash": "8fa2666d834191fcc0a6864c1e798721160e91b1dac555d1886c223b690bb55f"
+        }
+    },
+    "homepage": "https://opensource.mlabs.ng/packages/dockyard",
+    "license": "MIT",
+    "description": "All your web apps in one window, each with its own login."
+}
