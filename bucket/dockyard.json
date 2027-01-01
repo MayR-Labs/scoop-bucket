@@ -1,19 +1,19 @@
 {
-    "version": "0.18.0",
+    "version": "0.19.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/MayR-Labs/dockyard-go/releases/download/v0.18.0/dockyard_0.18.0_windows_amd64.zip",
+            "url": "https://github.com/MayR-Labs/dockyard-go/releases/download/v0.19.0/dockyard_0.19.0_windows_amd64.zip",
             "bin": [
                 "dockyard.exe"
             ],
-            "hash": "11fd338d5729d0b4f61ea305a869b4f25f033141c9d375041c467cee00c974f9"
+            "hash": "f403609c001684c03cba253b7561c0e6f57281e13f41cf6e7597b8e93cde30d5"
         },
         "arm64": {
-            "url": "https://github.com/MayR-Labs/dockyard-go/releases/download/v0.18.0/dockyard_0.18.0_windows_arm64.zip",
+            "url": "https://github.com/MayR-Labs/dockyard-go/releases/download/v0.19.0/dockyard_0.19.0_windows_arm64.zip",
             "bin": [
                 "dockyard.exe"
             ],
-            "hash": "75fafff6da7bdd61d7db5d4224760563edf0b301855e396c8a0d5a6da804a3e8"
+            "hash": "e764183cc346507d29bcc95b0cbbd71518a2b82334b82c293ed6704575ecdd2d"
         }
     },
     "homepage": "https://opensource.mlabs.ng/packages/dockyard",
